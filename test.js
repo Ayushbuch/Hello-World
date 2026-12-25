@@ -3,3 +3,9 @@ function trail(word){
 }
 
 word("HEllO there");
+
+let num = 9;
+let num2 = 5;
+let sum = num + num2;
+
+console.log(sum);
